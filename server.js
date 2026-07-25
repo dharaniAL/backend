@@ -22,6 +22,6 @@ mongoose.connect("mongodb+srv://dharanivlr11_db_user:qWicoMNBhkNIgaLj@cluster0.f
 
 
 app.listen(3000, ()=>{
-    console.log("Server is up and running at port 3000");
+    console.log("Server is up and running at port 3000 and depoly on render");
     
 })
